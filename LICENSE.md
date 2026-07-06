@@ -1,4 +1,4 @@
-# 
+# 自定义 Expensify 脚本 Mac OS版 | 智能 Expensify 脚本 PC Windows版。集成 自雇支持 和 多级审批，跨平台性能最大化。
 
 
 
